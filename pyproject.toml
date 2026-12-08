@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valm"
+version = "0.1.0"
+description = "Deterministic graph process compiler with dynamic state constraints and spectral cross-domain analogy matching"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Daniel" }]
+requires-python = ">=3.10"
+keywords = ["graphs", "neuro-symbolic", "ai-agents", "planning", "spectral-graph", "constraints"]
+dependencies = [
+    "networkx>=3.0",
+    "numpy>=1.24",
+]
+
+[project.urls]
+Homepage = "https://github.com"
+Repository = "https://github.com"
+
+[tool.setuptools.packages.find]
+include = ["valm*"]
